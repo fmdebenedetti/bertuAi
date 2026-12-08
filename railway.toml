@@ -1,0 +1,7 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "pnpm install --frozen-lockfile && pnpm --filter @bertuai/api exec playwright install --with-deps chromium"
+
+[deploy]
+startCommand = "pnpm --filter @bertuai/api start"
+healthcheckPath = "/health"

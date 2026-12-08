@@ -1,0 +1,33 @@
+{
+  "name": "@bertuai/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "@bertuai/domain": "workspace:*",
+    "@nestjs/common": "^12.6.2",
+    "@nestjs/core": "^12.6.2",
+    "@nestjs/platform-express": "^12.6.2",
+    "@supabase/supabase-js": "^2.119.2",
+    "jose": "^6.3.1",
+    "playwright": "^1.65.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "^12.6.2",
+    "@types/node": "^26.6.10",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "start": "tsx --env-file-if-exists=../.env src/main.ts",
+    "test": "node --test test/*.test.ts && tsx --test test/http/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}

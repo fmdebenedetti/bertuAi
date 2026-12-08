@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bertu fixture</title>
+  </head>
+  <body>
+    <h1>Bertu fixture</h1>
+    <form>
+      <label>
+        Name
+        <input name="name" />
+      </label>
+      <button type="button" id="go">Go</button>
+    </form>
+    <script>
+      document.querySelector("#go").addEventListener("click", () => {
+        const name = document.querySelector("[name=name]").value;
+        document.querySelector("h1").textContent = name;
+        history.replaceState(null, "", `${location.pathname}?ready=${encodeURIComponent(name)}`);
+      });
+    </script>
+  </body>
+</html>

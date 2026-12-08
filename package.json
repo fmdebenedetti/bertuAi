@@ -1,0 +1,15 @@
+{
+  "name": "bertuai",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@10.21.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @bertuai/api start",
+    "dev:ui": "pnpm --filter @bertuai/ui dev",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck"
+  }
+}
